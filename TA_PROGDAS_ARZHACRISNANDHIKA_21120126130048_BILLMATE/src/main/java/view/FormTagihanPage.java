@@ -88,7 +88,10 @@ public class FormTagihanPage extends Halaman {
         HBox.setHgrow(kartuForm, Priority.ALWAYS);
 
         Label gambar = new Label("🧾");
-        gambar.setStyle("-fx-font-size: 72px;");
+        gambar.setStyle(
+                "-fx-font-family: 'Segoe UI Emoji';" +
+                        "-fx-font-size: 72px;"
+        );
         judulIlustrasi.getStyleClass().add("judul-kartu");
         Label ket = new Label("untuk pengelolaan yang lebih baik.");
         ket.getStyleClass().add("teks-abu");

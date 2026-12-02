@@ -75,6 +75,10 @@ public final class UiKit {
 
     public static StackPane ikonBulat(String emoji, String warna) {
         Label l = new Label(emoji);
+        l.setStyle(
+                "-fx-font-family: 'Segoe UI Emoji';" +
+                        "-fx-font-size: 24px;"
+        );
         l.getStyleClass().add("ikon-emoji");
         StackPane p = new StackPane(l);
         p.getStyleClass().addAll("ikon-bulat", "ikon-" + warna);
